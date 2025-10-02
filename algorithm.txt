@@ -1,0 +1,19 @@
+Algorigl phrase
+var
+  longeure:integer
+  espaces:integer
+  voyelles:enteger
+  c:string
+Begin
+	write"
+repeat
+	read(c)
+	until c==='.'
+end
+begin
+if (longeure:=1) then
+espaces:=0
+else
+espace:=espace+1
+end if
+end
